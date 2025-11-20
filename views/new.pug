@@ -1,0 +1,30 @@
+extends layout
+
+block content
+    h1 New Character
+    p
+        a(href="/list") List
+    
+    form(method="POST", action="/new")
+        div 
+            label(for="id") Id: 
+            input(type="number", id="id", name="id", required)
+
+        div
+            label(for="name") Name:
+            input(type="text", id="name", name="name", required)
+
+        div
+            label(for="job") Job:
+            input(type="text", id="job", name="job", required)
+
+        div
+            label(for="weapon") Weapon:
+            input(type="text", id="weapon", name="weapon", required)
+
+        div
+            label(for="level") Level:
+            input(type="number", id="level", name="level", min="1", max="99", required)
+        
+        div
+            button(type="submit") Save

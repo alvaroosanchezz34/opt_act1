@@ -1,0 +1,13 @@
+extends layout
+
+block content
+    h1 Character list
+    p 
+        a(href="/new") New character
+
+    if characters && characters.length > 0
+        ul
+            each ch in characters
+                li #{ch.name} - #{ch.job} (Level #{ch.level})
+    else
+        p There are no characters
